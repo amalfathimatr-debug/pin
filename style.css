@@ -1,18 +1,18 @@
 body {
     font-family: Arial;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: brown;
 }
 
 header {
     background-color: #333;
-    color: white;
+    color: pink;
     text-align: center;
     padding: 20px;
 }
 
 nav {
-    background-color: #555;
+    background-color: pink;
 }
 
 nav ul {
@@ -27,7 +27,7 @@ nav ul li {
 }
 
 nav ul li a {
-    color: white;
+    color: pink;
     text-decoration: none;
 }
 
@@ -44,7 +44,7 @@ nav ul li a {
 }
 
 .box {
-    background: white;
+    background: red;
     padding: 20px;
     width: 200px;
     border: 1px solid #ddd;
